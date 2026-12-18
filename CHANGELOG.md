@@ -1,5 +1,16 @@
 # Változások
 
+## 2.0 – 2026-12-18
+Az első végleges 2.0-s kiadás: a Zsen Admin új neve FlowAdmin. A 2.0 előzetes kiadásainak (alpha, beta1–beta16)
+minden újdonságát tartalmazza, köztük:
+- **FlowAdmin név és Flow Frame ablakstílus**: saját fejléc a verzióval, mintákból választható ablakgombok,
+  animációk, ablakárnyék és lekerekített sarkok, a párbeszédablakokban is.
+- **Licenc és önfrissítés** (beta16): ingyenes mód legfeljebb 20 mentett kapcsolattal, támogatói kulccsal
+  korlátlan; a program magától frissül a nyilvános flowadmin-public tárolóból.
+- **SSH beépített terminállal, Azure Virtual Desktop / Windows 365, billentyűkombinációk küldése**, új
+  megjelenési beállítások.
+- **Leírás**: a README, a telepítő tájékoztatója és a képernyőképek a FlowAdmin nevével és új felületével.
+
 ## 2.0-beta16 – 2026-12-18 (előzetes kiadás)
 - **Licenc (ingyenes és támogatói mód).** A FlowAdmin továbbra is ingyenes, és kulcs nélkül is minden
   funkciója működik. Az egyetlen korlát ingyenes módban: legfeljebb **20 mentett kapcsolat** (RDP / VNC / SSH)
